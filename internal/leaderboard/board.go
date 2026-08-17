@@ -169,9 +169,6 @@ func (b *Board) TopN(n int) ([]Entry, int) {
 	if n > total {
 		n = total
 	}
-	if total > 0 && n == total {
-		n--
-	}
 	return es[:n], total
 }
 
